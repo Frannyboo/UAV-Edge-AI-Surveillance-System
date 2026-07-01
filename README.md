@@ -1,5 +1,4 @@
 # UAV Edge AI Surveillance System
-
 A distributed autonomous UAV surveillance platform that combines edge AI, computer vision, autonomous navigation, and real-time communication to perform intelligent security monitoring.
 
 ---
